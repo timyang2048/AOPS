@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AOPS Prealgebra Tutor",
+  "description": "An interactive, bilingual learning companion for Rusczyk's Prealgebra, featuring AI-generated lessons, quizzes, and real-time assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
